@@ -21,7 +21,7 @@ const Contact = () => {
               ✉
             </span>
             <p className="text-gray-300 group-hover:text-white transition">
-              vishal0811singh@gmail.com
+              viditbiswas18@gmail.com
             </p>
           </div>
 
@@ -30,7 +30,7 @@ const Contact = () => {
               ☎
             </span>
             <p className="text-gray-300 group-hover:text-white transition">
-              +91 63973 58371
+              +91 7895709753
             </p>
           </div>
         </div>
